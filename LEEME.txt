@@ -1,0 +1,13 @@
+MAKINAFACTORY
+
+WINDOWS
+1. Extrae todo el zip en una carpeta (clic derecho > Extraer todo).
+2. Doble clic en "Abrir MAKINAFACTORY.bat". Se abre la app en su propia ventana.
+3. Opcional: doble clic en "Crear icono en el escritorio.vbs" para tener un icono en el escritorio.
+   Si Windows avisa, pulsa "Mas informacion" > "Ejecutar de todas formas".
+
+MAC
+1. Extrae el zip.
+2. Clic derecho en "Abrir MAKINAFACTORY.command" > Abrir (la primera vez).
+
+No muevas ni borres los demas archivos de la carpeta.
